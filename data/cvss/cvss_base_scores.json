@@ -1,0 +1,81 @@
+{
+  "metrics": {
+    "attack_vector": {
+      "network": 0.85,
+      "adjacent": 0.62,
+      "local": 0.55,
+      "physical": 0.2
+    },
+    "attack_complexity": {
+      "low": 0.77,
+      "high": 0.44
+    },
+    "privileges_required": {
+      "none": 0.85,
+      "low": 0.62,
+      "high": 0.27
+    },
+    "user_interaction": {
+      "none": 0.85,
+      "required": 0.62
+    },
+    "scope": {
+      "unchanged": 1.0,
+      "changed": 1.08
+    },
+    "confidentiality": {
+      "none": 0.0,
+      "low": 0.22,
+      "high": 0.56
+    },
+    "integrity": {
+      "none": 0.0,
+      "low": 0.22,
+      "high": 0.56
+    },
+    "availability": {
+      "none": 0.0,
+      "low": 0.22,
+      "high": 0.56
+    }
+  },
+  "temporal_metrics": {
+    "exploit_code_maturity": {
+      "unproven": 0.91,
+      "proof_of_concept": 0.94,
+      "functional": 0.97,
+      "high": 1.0,
+      "not_defined": 1.0
+    },
+    "remediation_level": {
+      "official_fix": 0.95,
+      "temporary_fix": 0.96,
+      "workaround": 0.97,
+      "unavailable": 0.98,
+      "not_defined": 1.0
+    },
+    "report_confidence": {
+      "unknown": 0.92,
+      "reasonable": 0.96,
+      "confirmed": 1.0,
+      "not_defined": 1.0
+    }
+  },
+  "environmental_metrics": {
+    "confidentiality_requirement": {
+      "low": 0.5,
+      "medium": 1.0,
+      "high": 1.5
+    },
+    "integrity_requirement": {
+      "low": 0.5,
+      "medium": 1.0,
+      "high": 1.5
+    },
+    "availability_requirement": {
+      "low": 0.5,
+      "medium": 1.0,
+      "high": 1.5
+    }
+  }
+}

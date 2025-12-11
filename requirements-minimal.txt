@@ -1,0 +1,25 @@
+# Минимальный набор для прототипа
+pydantic>=2.0.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+jinja2>=3.1.0
+weasyprint>=57.0
+rich>=13.0.0
+streamlit>=1.28.0
+numpy>=1.24.0
+pandas>=2.0.0
+plotly>=5.17.0
+sqlalchemy>=2.0.0
+asyncpg>=0.29.0
+redis>=5.0.0
+celery>=5.3.0
+kafka-python>=2.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+cryptography>=41.0.0
+prometheus-client>=0.19.0
+pytest>=7.4.0
+faker>=19.0.0
+docker>=6.1.0
+boto3>=1.28.0

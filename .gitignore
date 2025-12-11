@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Data
+data/local/
+reports/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Virtual Environment
+venv/
+env/
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Project specific
+*.pdf
+*.html
+*.xlsx

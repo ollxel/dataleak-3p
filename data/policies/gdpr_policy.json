@@ -1,0 +1,58 @@
+{
+  "policy_id": "policy-gdpr-001",
+  "name": "GDPR Compliance Policy",
+  "description": "Политика соответствия General Data Protection Regulation",
+  "applicable_regulations": ["GDPR"],
+  "version": "1.0",
+  "effective_date": "2024-01-01",
+  "requirements": {
+    "encryption": {
+      "required": true,
+      "description": "Шифрование данных при передаче и хранении",
+      "standards": ["TLS 1.2+", "AES-256"],
+      "compliance_check": "encryption_check"
+    },
+    "access_control": {
+      "required": true,
+      "description": "Контроль доступа на основе ролей",
+      "standards": ["RBAC", "Principle of least privilege"],
+      "compliance_check": "access_control_check"
+    },
+    "data_minimization": {
+      "required": true,
+      "description": "Сбор только необходимых данных",
+      "compliance_check": "data_minimization_check"
+    },
+    "consent_management": {
+      "required": true,
+      "description": "Управление согласием пользователей",
+      "compliance_check": "consent_check"
+    },
+    "breach_notification": {
+      "required": true,
+      "description": "Уведомление о нарушениях в течение 72 часов",
+      "timeline_hours": 72,
+      "compliance_check": "breach_notification_check"
+    }
+  },
+  "penalties": {
+    "tier_1": {
+      "description": "Нарушения основных принципов",
+      "max_fine_percent": 2,
+      "max_fine_amount_eur": 10000000
+    },
+    "tier_2": {
+      "description": "Серьезные нарушения",
+      "max_fine_percent": 4,
+      "max_fine_amount_eur": 20000000
+    }
+  },
+  "data_subject_rights": [
+    "right_to_access",
+    "right_to_rectification",
+    "right_to_erasure",
+    "right_to_restrict_processing",
+    "right_to_data_portability",
+    "right_to_object"
+  ]
+}
